@@ -1,0 +1,217 @@
+[
+  {
+    "ContainingType": "StreamBestApi.Controllers.LookupsController",
+    "Method": "GetCountires",
+    "RelativePath": "api/V1/Language/Countries",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StreamBestApi.Controllers.LookupsController",
+    "Method": "GetGenres",
+    "RelativePath": "api/V1/Language/Genres",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StreamBestApi.Controllers.LookupsController",
+    "Method": "GetLanagues",
+    "RelativePath": "api/V1/Language/Languages",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StreamBestApi.Controllers.MovieController",
+    "Method": "GetMovies",
+    "RelativePath": "api/V1/Movie",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StreamBestApi.Controllers.MovieController",
+    "Method": "AddMovie",
+    "RelativePath": "api/V1/Movie",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Request",
+        "Type": "StreamBestApi.Models.Movie.AddMovieRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StreamBestApi.Controllers.MovieController",
+    "Method": "UpdateMovie",
+    "RelativePath": "api/V1/Movie",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Request",
+        "Type": "StreamBestApi.Models.Movie.UpdateMovieRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StreamBestApi.Controllers.MovieController",
+    "Method": "DeleteMovie",
+    "RelativePath": "api/V1/Movie",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Token",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "MovieID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StreamBestApi.Controllers.MovieController",
+    "Method": "GetMovie",
+    "RelativePath": "api/V1/Movie/{ID}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "ID",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StreamBestApi.Controllers.PlanController",
+    "Method": "GetPlans",
+    "RelativePath": "api/V1/Plan",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StreamBestApi.Controllers.UserController",
+    "Method": "AddUser",
+    "RelativePath": "api/V1/User",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Request",
+        "Type": "StreamBestApi.Models.User.CreateUserRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StreamBestApi.Controllers.UserController",
+    "Method": "UpdateUser",
+    "RelativePath": "api/V1/User",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Request",
+        "Type": "StreamBestApi.Models.User.UpdateUserRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StreamBestApi.Controllers.UserController",
+    "Method": "GetUser",
+    "RelativePath": "api/V1/User/${Token}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Token",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StreamBestApi.Controllers.UserController",
+    "Method": "ChangePassowrd",
+    "RelativePath": "api/V1/User/ChangePassword",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Request",
+        "Type": "StreamBestApi.Models.User.ChangePasswordRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StreamBestApi.Controllers.UserController",
+    "Method": "Login",
+    "RelativePath": "api/V1/User/Login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Request",
+        "Type": "StreamBestApi.Models.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StreamBestApi.Controllers.UserController",
+    "Method": "SendOTP",
+    "RelativePath": "api/V1/User/SendOTP",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Email",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
